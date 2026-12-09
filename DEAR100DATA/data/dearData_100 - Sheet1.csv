@@ -3,10 +3,10 @@
 ,2,lunch,chicken and chips,okay,£7.10,bought
 ,3,lunch,sandwich,good,n/a,homemade
 ,4,lunch,pizza,good,£4.05,bought
-,5,lunch,drink,okay,n/a,bought
+,5,lunch,coke,okay,n/a,bought
 ,6,lunch,rice and doner kebab,good,n/a,bought
 ,7,lunch,chicken wrap,good,£2.99,bought
-,8,lunch,drink,okay,£1.00,bought
+,8,lunch,fanta,okay,£1.00,bought
 ,9,lunch,chips,good,£1.00,bought
 ,10,lunch,ice cream sandwich,okay,£2.50,bought
 ,11,lunch,rice,good,n/a,homemade
@@ -93,3 +93,8 @@
 ,,drink,monster energy drink,good,£1.60,bought
 ,,snack,cake,amazing,£3.00,bought
 ,,dinner,tuna sandwich,good,n/a,homemade
+,,breakfast,toast,good,n/a,homemade
+,,lunch,lamb doner kebab,amazing,£10.99,bought
+,,drink,oreo milkshake,okay,£4.79,bought
+,,snack,twirl chocolate,good,£2.99,bought
+,,dinner,rice and daal,good,n/a,homemade
