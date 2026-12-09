@@ -1,4 +1,3 @@
-
 Table table;
 Plate[] plates = new Plate[100];
 PImage plateImage;
@@ -21,7 +20,7 @@ void setup() {
   println("Data items: " + table.getRowCount());
 
   cellW = width / cols;
-  cellH = (height - gridTop) / rows;
+  cellH = (height - gridTop - 50) / rows;
 
   plateImage = loadImage("WhitePlate.png");
 }
@@ -148,20 +147,23 @@ void draw() {
       mouseY < gridTop + (r + 1) * cellH) {
 
       fill(20);
-      textSize(14);
+      textAlign(CENTER);
+      textSize(16);
+      textAlign(CENTER);
+      textSize(16);
 
       if  (mode == 2) {
         text(
           item.getString("time"),
           width/2,
           height - 15);
-      } else
-
+      } else if (mode == 3) {
         text(
-          item.getString("meal"),
+          item.getString("homemade/bought"),
           width/2,
-          height - 15
-          );
+          height - 15);
+      } else
+        text(item.getString("meal") + " | " + taste + " | " + item.getString("price"), width/2, height - 15 );
     }
   }
 }
